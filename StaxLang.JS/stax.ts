@@ -1962,7 +1962,7 @@ export class Runtime {
                 if (b === 0n) result = a;
                 else {
                     result = a % b;
-                    if (result.valueOf() < 0) result += b;
+                    if (result.valueOf() < 0) result += abs(b);
                 }
             }
             else if (a instanceof Rational && b instanceof Rational) {
