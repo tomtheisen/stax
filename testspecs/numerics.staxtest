@@ -141,6 +141,14 @@
 	out
 0.5
 	in
+-5 3
+	out
+1
+	in
+-5 -3
+	out
+1
+	in
 7 0
 	out
 7
